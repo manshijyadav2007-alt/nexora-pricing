@@ -1,0 +1,1026 @@
+
+/* ==========================================
+   NEXORA — MEMBERSHIP PRICING
+   Complete Responsive Stylesheet
+========================================== */
+
+
+/* ROOT VARIABLES */
+
+:root {
+
+    --forest: #003D2E;
+    --forest-light: #145A43;
+
+    --lime: #D9FFA0;
+    --lavender: #DDD6FF;
+
+    --white: #FFFFFF;
+
+    --ink: #102B24;
+    --muted: #596A60;
+
+    --border: #AEBEAC;
+
+    --green: #08734C;
+
+    --shadow:
+        0 12px 30px rgba(0, 40, 28, 0.08);
+
+}
+
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    font-family: 'DM Sans', sans-serif;
+
+    background: var(--forest);
+
+    color: var(--ink);
+
+    min-height: 100vh;
+
+    line-height: 1.6;
+
+}
+
+
+/* MAIN WRAPPER */
+
+.pricing-wrapper {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 32px;
+
+}
+
+
+/* PRICING PANEL */
+
+.pricing-section {
+
+    width: 100%;
+
+    max-width: 1450px;
+
+    margin: 0 auto;
+
+    padding: 48px 4% 45px;
+
+    background: var(--lime);
+
+    border-radius: 30px;
+
+}
+
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero {
+
+    text-align: center;
+
+    margin-bottom: 38px;
+
+}
+
+
+.eyebrow {
+
+    display: inline-block;
+
+    padding: 4px 12px;
+
+    border: 1px solid rgba(16, 43, 36, 0.45);
+
+    border-radius: 30px;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.4px;
+
+    color: var(--ink);
+
+    margin-bottom: 17px;
+
+}
+
+
+.hero h1 {
+
+    font-size: clamp(36px, 5vw, 65px);
+
+    font-weight: 500;
+
+    letter-spacing: -3px;
+
+    line-height: 1.15;
+
+    color: var(--ink);
+
+    margin-bottom: 15px;
+
+}
+
+
+.hero h1 em {
+
+    font-family: 'Playfair Display', serif;
+
+    font-weight: 500;
+
+    font-style: italic;
+
+}
+
+
+.hero-description {
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    color: #344B3E;
+
+}
+
+
+/* ==========================================
+   BILLING TOGGLE
+========================================== */
+
+.billing-area {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 27px;
+
+}
+
+
+.billing-toggle {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 3px;
+
+    padding: 4px;
+
+    background: rgba(255, 255, 255, 0.55);
+
+    border: 1px solid rgba(16, 43, 36, 0.18);
+
+    border-radius: 40px;
+
+}
+
+
+.billing-option {
+
+    border: none;
+
+    background: transparent;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+
+    font-family: inherit;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    color: var(--ink);
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+
+}
+
+
+.billing-option.active {
+
+    background: var(--forest);
+
+    color: white;
+
+}
+
+
+.save-badge {
+
+    padding: 7px 12px;
+
+    background: var(--forest);
+
+    color: white;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+    border-radius: 30px;
+
+}
+
+
+/* ==========================================
+   PRICING GRID
+========================================== */
+
+.pricing-grid {
+
+    width: 100%;
+
+    max-width: 1250px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 17px;
+
+    align-items: stretch;
+
+}
+
+
+/* ==========================================
+   PRICING CARDS
+========================================== */
+
+.pricing-card {
+
+    position: relative;
+
+    min-width: 0;
+
+    padding: 23px 20px 27px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    border-radius: 15px;
+
+    box-shadow: var(--shadow);
+
+    display: flex;
+
+    flex-direction: column;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+}
+
+
+.pricing-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 16px 32px rgba(0, 40, 28, 0.15);
+
+}
+
+
+/* POPULAR CARD */
+
+.pricing-card.popular {
+
+    background: var(--lavender);
+
+    border: 1px solid #A79ACD;
+
+}
+
+
+/* ==========================================
+   POPULAR BADGE
+========================================== */
+
+.popular-badge {
+
+    position: absolute;
+
+    top: 15px;
+
+    right: 15px;
+
+    padding: 5px 12px;
+
+    border-radius: 30px;
+
+    background: var(--forest);
+
+    color: white;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.3px;
+
+}
+
+
+/* ==========================================
+   PLAN HEADER
+========================================== */
+
+.plan-header {
+
+    min-height: 65px;
+
+    margin-bottom: 15px;
+
+    padding-right: 55px;
+
+}
+
+
+.plan-header h2 {
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    letter-spacing: -0.4px;
+
+    margin-bottom: 4px;
+
+    color: var(--ink);
+
+}
+
+
+.plan-header p {
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    color: var(--muted);
+
+}
+
+
+/* ==========================================
+   PRICE DISPLAY
+========================================== */
+
+.price-container {
+
+    display: flex;
+
+    align-items: baseline;
+
+    gap: 2px;
+
+    margin-top: 5px;
+
+}
+
+
+.currency {
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    color: var(--ink);
+
+}
+
+
+.price {
+
+    font-size: clamp(28px, 3vw, 39px);
+
+    font-weight: 800;
+
+    letter-spacing: -1.5px;
+
+    color: var(--ink);
+
+    transition: opacity 0.15s ease;
+
+}
+
+
+.price-unit {
+
+    font-size: 10px;
+
+    color: #64766A;
+
+    margin-bottom: 18px;
+
+}
+
+
+/* ==========================================
+   PLAN BUTTON
+========================================== */
+
+.plan-button {
+
+    width: 100%;
+
+    padding: 12px 10px;
+
+    border: 1px solid var(--forest);
+
+    border-radius: 40px;
+
+    background: var(--forest);
+
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+
+}
+
+
+.plan-button:hover {
+
+    background: var(--forest-light);
+
+    transform: translateY(-2px);
+
+}
+
+
+/* CALL LINK */
+
+.call-link {
+
+    display: block;
+
+    width: fit-content;
+
+    margin: 9px auto 0;
+
+    font-size: 10px;
+
+    color: var(--ink);
+
+    text-decoration: underline;
+
+    text-underline-offset: 3px;
+
+}
+
+
+.call-link:hover {
+
+    color: var(--green);
+
+}
+
+
+/* ==========================================
+   FEATURES
+========================================== */
+
+.feature-list {
+
+    margin-top: 17px;
+
+    padding: 18px 0 0;
+
+    border-top: 1px solid rgba(16, 43, 36, 0.22);
+
+}
+
+
+.feature-list h3 {
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    margin-bottom: 13px;
+
+    color: var(--ink);
+
+}
+
+
+.feature-list ul {
+
+    list-style: none;
+
+}
+
+
+.feature-list li {
+
+    position: relative;
+
+    padding-left: 19px;
+
+    margin-bottom: 8px;
+
+    font-size: 10px;
+
+    line-height: 1.6;
+
+    color: #35483D;
+
+}
+
+
+.feature-list li::before {
+
+    content: "✓";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+    color: var(--forest);
+
+    font-weight: 800;
+
+}
+
+
+/* INCLUDED SERVICES */
+
+.services-heading {
+
+    margin-top: 20px;
+
+    margin-bottom: 11px !important;
+
+}
+
+
+.service-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+}
+
+
+.service-tags span {
+
+    padding: 5px 9px;
+
+    border: 1px solid #C4CEC0;
+
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.65);
+
+    font-size: 9px;
+
+    color: #34483C;
+
+}
+
+
+/* ==========================================
+   FOOTNOTE
+========================================== */
+
+.pricing-note {
+
+    text-align: center;
+
+    margin-top: 32px;
+
+    font-size: 10px;
+
+    color: #405744;
+
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer {
+
+    max-width: 1450px;
+
+    margin: 0 auto;
+
+    padding: 25px 5px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    color: white;
+
+}
+
+
+.footer-logo {
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+
+    text-decoration: none;
+
+    color: white;
+
+}
+
+
+.footer-logo span {
+
+    color: var(--lime);
+
+}
+
+
+.footer p {
+
+    font-size: 11px;
+
+    color: #D1E2D8;
+
+}
+
+
+.back-top {
+
+    color: white;
+
+    font-size: 11px;
+
+    text-decoration: none;
+
+}
+
+
+.back-top:hover {
+
+    color: var(--lime);
+
+}
+
+
+/* ==========================================
+   NOTIFICATION
+========================================== */
+
+.notification {
+
+    position: fixed;
+
+    z-index: 1000;
+
+    bottom: 25px;
+
+    right: 25px;
+
+    max-width: calc(100vw - 40px);
+
+    padding: 15px 22px;
+
+    background: #102B24;
+
+    color: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.2);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform: translateY(15px);
+
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease,
+        visibility 0.25s ease;
+
+}
+
+
+.notification.show {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: translateY(0);
+
+}
+
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+button:focus-visible,
+a:focus-visible {
+
+    outline: 3px solid #A05D00;
+
+    outline-offset: 4px;
+
+}
+
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .pricing-wrapper {
+
+        padding: 22px;
+
+    }
+
+    .pricing-section {
+
+        padding: 45px 3%;
+
+    }
+
+    .pricing-grid {
+
+        gap: 12px;
+
+    }
+
+    .pricing-card {
+
+        padding: 22px 15px;
+
+    }
+
+    .price {
+
+        font-size: 32px;
+
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 800px) {
+
+    .pricing-wrapper {
+
+        padding: 16px;
+
+    }
+
+    .pricing-section {
+
+        padding: 45px 5%;
+
+        border-radius: 23px;
+
+    }
+
+    .pricing-grid {
+
+        max-width: 470px;
+
+        grid-template-columns: 1fr;
+
+        gap: 23px;
+
+    }
+
+    .pricing-card {
+
+        padding: 25px 23px;
+
+    }
+
+    .pricing-card.popular {
+
+        order: -1;
+
+    }
+
+    .price {
+
+        font-size: 38px;
+
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .pricing-wrapper {
+
+        padding: 10px;
+
+    }
+
+    .pricing-section {
+
+        padding: 38px 17px;
+
+        border-radius: 19px;
+
+    }
+
+    .hero {
+
+        margin-bottom: 32px;
+
+    }
+
+    .hero h1 {
+
+        font-size: 36px;
+
+        letter-spacing: -2px;
+
+    }
+
+    .hero-description {
+
+        font-size: 11px;
+
+    }
+
+    .billing-area {
+
+        gap: 8px;
+
+        flex-wrap: wrap;
+
+    }
+
+    .billing-option {
+
+        padding: 9px 15px;
+
+        font-size: 11px;
+
+    }
+
+    .save-badge {
+
+        font-size: 8px;
+
+    }
+
+    .pricing-card {
+
+        padding: 24px 18px;
+
+    }
+
+    .plan-header h2 {
+
+        font-size: 17px;
+
+    }
+
+    .price {
+
+        font-size: 36px;
+
+    }
+
+    .footer {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+    .notification {
+
+        left: 20px;
+
+        right: 20px;
+
+        bottom: 15px;
+
+        max-width: none;
+
+        text-align: center;
+
+    }
+
+}
+
+
+/* ==========================================
+   REDUCED MOTION SUPPORT
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        scroll-behavior: auto !important;
+
+        transition: none !important;
+
+        animation: none !important;
+
+    }
+
+    .pricing-card:hover {
+
+        transform: none;
+
+    }
+
+    .notification {
+
+        transform: none;
+
+    }
+
+}

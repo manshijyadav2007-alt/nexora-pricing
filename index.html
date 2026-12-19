@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore NEXORA membership pricing. Find the perfect plan for your business.">
+
+    <meta name="theme-color" content="#003D2E">
+
+    <title>NEXORA — Membership Pricing</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="pricing-wrapper">
+
+        <section class="pricing-section" id="pricing">
+
+            <!-- HEADER -->
+            <header class="hero">
+
+                <span class="eyebrow">PRICING</span>
+
+                <h1>
+                    Membership <em>pricing</em>
+                </h1>
+
+                <p class="hero-description">
+                    Invest in design that drives your business.<br>
+                    Clear, straightforward plans tailored to your needs.
+                </p>
+
+                <!-- BILLING SWITCH -->
+                <div class="billing-area">
+
+                    <div class="billing-toggle"
+                         role="group"
+                         aria-label="Choose billing period">
+
+                        <button
+                            type="button"
+                            id="monthly"
+                            class="billing-option active"
+                            aria-pressed="true">
+
+                            Monthly
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="yearly"
+                            class="billing-option"
+                            aria-pressed="false">
+
+                            Yearly
+
+                        </button>
+
+                    </div>
+
+                    <span class="save-badge">
+                        SAVE 20%
+                    </span>
+
+                </div>
+
+            </header>
+
+
+            <!-- PRICING CARDS -->
+            <section class="pricing-grid"
+                     aria-label="Membership plans">
+
+                <!-- STANDARD PLAN -->
+                <article class="pricing-card">
+
+                    <div class="plan-header">
+
+                        <h2>Standard</h2>
+
+                        <p>
+                            One request at a time.
+                            Pause or cancel anytime.
+                        </p>
+
+                    </div>
+
+
+                    <div class="price-container">
+
+                        <span class="currency">$</span>
+
+                        <span class="price"
+                              data-monthly="9"
+                              data-yearly="86">
+                            9
+                        </span>
+
+                    </div>
+
+                    <p class="price-unit">
+                        per month
+                    </p>
+
+
+                    <button
+                        class="plan-button"
+                        type="button"
+                        data-plan="Standard">
+
+                        Subscribe today
+
+                    </button>
+
+                    <a href="#features-standard" class="call-link">
+                        Look at all
+                    </a>
+
+
+                    <div class="feature-list"
+                         id="features-standard">
+
+                        <h3>Included features</h3>
+
+                        <ul>
+
+                            <li>One active project</li>
+                            <li>One senior designer</li>
+                            <li>Average 2–3 days delivery</li>
+                            <li>Unlimited revisions</li>
+                            <li>Basic analytics</li>
+                            <li>Secure payments</li>
+                            <li>Pause or cancel anytime</li>
+
+                        </ul>
+
+
+                        <h3 class="services-heading">
+                            Included services
+                        </h3>
+
+                        <div class="service-tags">
+
+                            <span>Graphic design</span>
+                            <span>Logo design</span>
+                            <span>Branding</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRO PLAN -->
+                <article class="pricing-card popular">
+
+                    <span class="popular-badge">
+                        Popular
+                    </span>
+
+
+                    <div class="plan-header">
+
+                        <h2>Pro</h2>
+
+                        <p>
+                            Two requests at a time.
+                            For growing businesses.
+                        </p>
+
+                    </div>
+
+
+                    <div class="price-container">
+
+                        <span class="currency">$</span>
+
+                        <span class="price"
+                              data-monthly="19"
+                              data-yearly="182">
+                            19
+                        </span>
+
+                    </div>
+
+                    <p class="price-unit">
+                        per month
+                    </p>
+
+
+                    <button
+                        class="plan-button"
+                        type="button"
+                        data-plan="Pro">
+
+                        Subscribe today
+
+                    </button>
+
+                    <a href="#features-pro" class="call-link">
+                        Look at all
+                    </a>
+
+
+                    <div class="feature-list"
+                         id="features-pro">
+
+                        <h3>Included features</h3>
+
+                        <ul>
+
+                            <li>Two active projects</li>
+                            <li>Senior designers and art director</li>
+                            <li>Average 2–3 days delivery</li>
+                            <li>Unlimited revisions</li>
+                            <li>Advanced analytics</li>
+                            <li>Priority support</li>
+                            <li>Pause or cancel anytime</li>
+
+                        </ul>
+
+
+                        <h3 class="services-heading">
+                            Included services
+                        </h3>
+
+                        <div class="service-tags">
+
+                            <span>Graphic design</span>
+                            <span>Logo design</span>
+                            <span>Branding</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT-BASED PLAN -->
+                <article class="pricing-card">
+
+                    <div class="plan-header">
+
+                        <h2>Project-Based</h2>
+
+                        <p>
+                            Ideal for specific goals.
+                            Custom project scope.
+                        </p>
+
+                    </div>
+
+
+                    <div class="price-container">
+
+                        <span class="currency">$</span>
+
+                        <span class="price"
+                              data-monthly="49"
+                              data-yearly="470">
+                            49
+                        </span>
+
+                    </div>
+
+                    <p class="price-unit">
+                        per month
+                    </p>
+
+
+                    <button
+                        class="plan-button"
+                        type="button"
+                        data-plan="Project-Based">
+
+                        Request a quote
+
+                    </button>
+
+                    <a href="#features-project" class="call-link">
+                        Look at all
+                    </a>
+
+
+                    <div class="feature-list"
+                         id="features-project">
+
+                        <h3>Included features</h3>
+
+                        <ul>
+
+                            <li>Customized project scope</li>
+                            <li>Specialized team</li>
+                            <li>Fixed deadlines</li>
+                            <li>Unlimited revisions</li>
+                            <li>Tailored to specific needs</li>
+                            <li>Flexible payment options</li>
+                            <li>Dedicated project support</li>
+
+                        </ul>
+
+
+                        <h3 class="services-heading">
+                            Included services
+                        </h3>
+
+                        <div class="service-tags">
+
+                            <span>UI/UX design</span>
+                            <span>Web design</span>
+                            <span>Branding</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- FOOTNOTE -->
+            <div class="pricing-note">
+
+                All prices shown are illustrative.
+                Choose a membership plan that suits your needs.
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer" id="footer">
+
+            <a href="#pricing" class="footer-logo">
+                NEXORA<span>.</span>
+            </a>
+
+            <p>
+                © 2026 NEXORA. All rights reserved.
+            </p>
+
+            <a href="#pricing" class="back-top">
+                Back to top ↑
+            </a>
+
+        </footer>
+
+    </main>
+
+
+    <!-- NOTIFICATION -->
+    <div
+        class="notification"
+        id="notification"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true">
+    </div>
+
+</body>
+</html>
